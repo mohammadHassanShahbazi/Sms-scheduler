@@ -3,8 +3,8 @@ import os
 from melipayamak import Api
 
 def send_test_sms():
-username = os.environ["MELIPAYAMAK_USERNAME"]
-password = os.environ["MELIPAYAMAK_PASSWORD"]
+    username = os.environ["MELIPAYAMAK_USERNAME"]
+    password = os.environ["MELIPAYAMAK_PASSWORD"]
     api = Api(username, password)
     sms = api.sms()
 
